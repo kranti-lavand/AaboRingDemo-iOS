@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import AaboRingSDK
 
 @main
 struct AaboRingDemoApp: App {
